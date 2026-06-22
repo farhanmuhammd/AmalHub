@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "379409934769",
+    "project_id": "amal-hub-2a520",
+    "storage_bucket": "amal-hub-2a520.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:379409934769:android:92f1ce1a6986e4a9fe3590",
+        "android_client_info": {
+          "package_name": "com.example.amalhub"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBlluNyiTNMwL_TmF2lYe1OJjpiC7RhFhA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
